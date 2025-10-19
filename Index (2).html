@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Climate Change Awareness</title>
+  <style>
+    /* ---------- GLOBAL STYLE ---------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to bottom, #e8f5e9, #cdeaf0);
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    /* ---------- HEADER ---------- */
+    header {
+      background: linear-gradient(120deg, #2d6a4f, #40916c, #52b788);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+      position: relative;
+      z-index: 2;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      bottom: -40px;
+      left: 0;
+      width: 100%;
+      height: 80px;
+      background: url('https://www.transparenttextures.com/patterns/green-dust-and-scratches.png');
+      opacity: 0.15;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+      animation: fadeIn 2s ease;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      font-style: italic;
+      animation: fadeIn 2.5s ease;
+    }
+
+    /* ---------- MAIN CONTENT ---------- */
+    .content {
+      max-width: 1000px;
+      margin: 70px auto 50px;
+      padding: 0 25px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .bg-leaves {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 200%;
+      background: url('https://png.pngtree.com/png-vector/20220617/ourmid/pngtree-tropical-leaves-transparent-background-png-image_5209349.png');
+      background-size: cover;
+      background-repeat: no-repeat;
+      opacity: 0.07;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    img {
+      width: 100%;
+      max-width: 600px;
+      display: block;
+      margin: 0 auto 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+      transition: transform 0.4s ease;
+      animation: fadeIn 1.5s ease;
+    }
+
+    img:hover {
+      transform: scale(1.03);
+    }
+
+    h2 {
+      color: #1b4332;
+      margin: 40px 0 10px;
+      border-left: 6px solid #52b788;
+      padding-left: 12px;
+      font-size: 1.6rem;
+      animation: fadeInUp 1.5s ease;
+    }
+
+    p {
+      text-align: justify;
+      margin-bottom: 20px;
+      font-size: 1.05rem;
+      line-height: 1.8;
+      animation: fadeInUp 1.8s ease;
+    }
+
+    ul {
+      list-style: none;
+      background-color: #f0f8ff;
+      border-radius: 15px;
+      padding: 25px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      margin-bottom: 25px;
+      animation: fadeInUp 2s ease;
+    }
+
+    ul li {
+      padding: 10px 0;
+      position: relative;
+      padding-left: 28px;
+      font-size: 1.05rem;
+    }
+
+    ul li::before {
+      content: "🌿";
+      position: absolute;
+      left: 0;
+      top: 6px;
+    }
+
+    /* ---------- QUOTE BOX ---------- */
+    .quote {
+      background-color: #d8f3dc;
+      border-left: 6px solid #40916c;
+      padding: 20px;
+      margin: 25px 0;
+      font-style: italic;
+      border-radius: 10px;
+      text-align: center;
+      animation: fadeInUp 2s ease;
+    }
+
+    /* ---------- CALL TO ACTION ---------- */
+    .cta {
+      text-align: center;
+      background: linear-gradient(120deg, #74c69d, #52b788, #40916c);
+      color: white;
+      padding: 50px 20px;
+      border-radius: 20px;
+      margin-top: 50px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      animation: fadeIn 2.5s ease;
+    }
+
+    .cta h3 {
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+    }
+
+    .cta p {
+      font-size: 1.1rem;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: white;
+      color: #2d6a4f;
+      padding: 12px 30px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #d8f3dc;
+      transform: scale(1.05);
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      background: linear-gradient(90deg, #2d6a4f, #40916c);
+      color: white;
+      text-align: center;
+      padding: 25px;
+      font-size: 0.9rem;
+      margin-top: 50px;
+      position: relative;
+      z-index: 2;
+    }
+
+    footer p {
+      margin: 5px 0;
+    }
+
+    /* ---------- ANIMATIONS ---------- */
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(-20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    @keyframes fadeInUp {
+      from {opacity: 0; transform: translateY(30px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    /* ---------- RESPONSIVE ---------- */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      h2 {
+        font-size: 1.3rem;
+      }
+      .cta h3 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="bg-leaves"></div>
+
+  <header>
+    <h1>🌍 Climate Change Awareness</h1>
+    <p>“Protect our planet, preserve our future.”</p>
+  </header>
+
+  <div class="content">
+    <img src="file:///storage/emulated/0/Android/data/com.teejay.trebedit/files/TrebEdit user files/79f36cc3633ce4c6b0b7f56f7273f0b7.jpg" alt="Climate Change Awareness">
+
+    <div class="quote">
+      “The Earth is what we all have in common.” — Wendell Berry
+    </div>
+
+    <h2>🌱 Where Did Climate Change Start?</h2>
+    <p>Climate change began centuries ago, but it grew worse during the Industrial Revolution when humans started burning fossil fuels like coal and oil. These activities released greenhouse gases into the atmosphere, trapping heat and disrupting Earth’s natural balance. Over the years, this has caused temperatures to rise, ice to melt, and weather patterns to become more extreme.</p>
+
+    <h2>💪 Why Should We Care?</h2>
+    <p>Climate change affects every part of life — from the food we eat to the air we breathe. Rising temperatures cause droughts, floods, stronger storms, and the loss of animal habitats. If we do nothing, future generations will live in a world that’s hotter, harsher, and harder to survive in. We have the power to change that — right now.</p>
+
+    <h2>🔥 Signs of a Changing Planet</h2>
+    <ul>
+      <li>Rising global temperatures year after year</li>
+      <li>Melting glaciers and increasing sea levels</li>
+      <li>Extreme heatwaves and powerful storms</li>
+      <li>Declining wildlife and disappearing forests</li>
+      <li>Ocean acidification and coral reef bleaching</li>
+    </ul>
+
+    <h2>🌿 How Can We Make a Difference?</h2>
+    <ul>
+      <li>Walk, bike, or use public transportation instead of driving</li>
+      <li>Save electricity — unplug chargers, switch off lights</li>
+      <li>Recycle and reduce plastic waste</li>
+      <li>Plant trees and protect green spaces</li>
+      <li>Support eco-friendly brands and policies</li>
+      <li>Educate others — small actions inspire big change</li>
+    </ul>
+
+    <div class="cta">
+      <h3>💚 Be a Climate Hero!</h3>
+      <p>Start today by taking one simple step — plant a tree, recycle waste, or share awareness online. Together, we can build a greener, cleaner world for everyone.</p>
+      <a href="#" class="btn">Join the Movement 🌎</a>
+    </div>
+  </div>
+
+  <footer>
+    <p><strong>Made by HATOL</strong> — Be the change for a better Earth 🌱</p>
+    <p>© 2025 Climate Awareness Project</p>
+  </footer>
+
+</body>
+</html>
